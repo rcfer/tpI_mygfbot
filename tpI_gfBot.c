@@ -1,4 +1,4 @@
-//aca va la cosa del github, voy  a subir este codigo
+//https://github.com/rcfer/tpI_mygfbot
 
 #include <stdio.h>
 #include <stdlib.h>
